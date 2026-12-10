@@ -1,3 +1,9 @@
+### Changed
+- **Breaking change** Drop support of Node.js below 20.19. The version [5.5.4](https://github.com/reportportal/agent-js-cypress/releases/tag/v5.5.4) is the latest that supports it.
+- `@reportportal/client-javascript` bumped to version `5.6.1`.
+- `mocha` bumped to version `12.0.3` to get the patched `serialize-javascript`.
+### Security
+- Updated versions of vulnerable packages (`serialize-javascript` `6.0.2` -> `7.1.5`, a transitive dependency of `mocha`).
 
 ## [5.5.4] - 2026-05-26
 ### Security
