@@ -10,6 +10,8 @@ Agent to integrate Cypress with ReportPortal.
 $ npm install --save-dev @reportportal/agent-js-cypress
 ```
 
+The agent requires Node.js `^20.19.0 || >=22.12.0` (same as [Mocha 12](https://github.com/mochajs/mocha/releases)).
+
 ## Usage
 
 ### Cypress version => 10
