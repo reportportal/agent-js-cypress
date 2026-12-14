@@ -29,3 +29,8 @@ example/screenshots/
 
 # Jest coverage
 coverage/
+
+# Personal AI-tool setup stays local: everyone keeps their own .claude/ folder.
+# The shared, tracked guide is AGENTS.md.
+CLAUDE.local.md
+.claude/
