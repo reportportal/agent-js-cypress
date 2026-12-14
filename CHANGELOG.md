@@ -1,3 +1,5 @@
+
+## [5.6.0] - 2026-12-14
 ### Changed
 - **Breaking change** Drop support of Node.js below 20.19. The version [5.5.4](https://github.com/reportportal/agent-js-cypress/releases/tag/v5.5.4) is the latest that supports it.
 - `@reportportal/client-javascript` bumped to version `5.6.1`.
